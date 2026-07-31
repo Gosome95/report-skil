@@ -1,0 +1,4 @@
+interface:
+  display_name: "마케팅 리포트 검수·코멘트"
+  short_description: "업데이트된 광고 리포트의 정합성을 검수하고 코멘트를 작성합니다."
+  default_prompt: "Use $audit-marketing-report to validate this updated marketing report and draft evidence-based weekly comments."
